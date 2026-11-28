@@ -1,16 +1,12 @@
 {
     "contacts" : [
         {
-            "name" : "Mum",
-            "phone" : "+91 7837219185"
-        },
-        {
             "name" : "Bawinder",
             "phone" : "+91 8198800167"
         },
         {
-            "name" : "Dad",
-            "phone" : "+91 8528211010"
+            "name" : "Bhavnish",
+            "phone" : "+91 9646120049"
         },
         {
             "name" : "Avneet",
